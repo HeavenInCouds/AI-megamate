@@ -53,7 +53,7 @@ async function askMegaMate(question) {
     thinkingMsg.textContent = data.reply || "No response received.";
   } catch (err) {
     thinkingMsg.textContent =
-      "Cannot reach backend at http://127.0.0.1:5000. Make sure Abishek has started 'python app.py'.";
+      "Cannot reach backend at https://ai-megamate.onrender.com. Make sure Abishek has started 'python app.py'.";
   } finally {
     userInput.disabled = false;
     sendBtn.disabled = false;
