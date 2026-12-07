@@ -1,0 +1,53 @@
+{
+  "college_info": {
+    "name": "Mega College",
+    "location": "Kumaripati, Lalitpur",
+    "affiliation": "Purbanchal University",
+    "contact_email": "info@megacollege.edu.np",
+    "office_hours": "Sunday - Friday, 7:00 AM - 4:00 PM"
+  },
+  "facilities": [
+    {
+      "name": "Computer Lab 1",
+      "location": "Block A, 2nd Floor",
+      "details": "Desktop PCs for C, C++, and Web Development practicals."
+    },
+    {
+      "name": "Library",
+      "location": "Block B, Ground Floor",
+      "details": "Open 7:30 AM - 4:30 PM. Student ID card required to borrow books."
+    },
+    {
+      "name": "Administration & Accounts",
+      "location": "Main Block, Ground Floor",
+      "details": "Handles admission documents, fee clearance, and ID cards."
+    }
+  ],
+  "notices": [
+    {
+      "id": 1,
+      "title": "Upcoming Board Examination Schedule",
+      "date": "2026-12-10",
+      "details": "Admit cards must be collected from the Admin Office two days before exams."
+    },
+    {
+      "id": 2,
+      "title": "Smart Mega, Connected Mega Hackathon",
+      "date": "2026-12-07",
+      "details": "Organized by Mega Computing Club. Demos start after the 5-hour build sprint."
+    }
+  ],
+  "academic_resources": [
+    {
+      "program": "Bachelor in Computer Engineering",
+      "subjects": ["C Programming", "OOP in C++", "Digital Logic", "Engineering Mathematics", "Applied Mechanics"],
+      "notes_info": "Department syllabus and past question banks are available at the Library desk."
+    }
+  ],
+  "suggested_questions": [
+    "Where is the computer lab?",
+    "What are the latest college notices?",
+    "What subjects are in Computer Engineering?",
+    "When is the administration office open?"
+  ]
+}

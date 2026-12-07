@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MegaMate | Campus Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-group">
+      <button
+        type="button"
+        id="logo-btn"
+        class="logo-btn"
+        title="Admin Login"
+        aria-label="Open Admin Login"
+      >
+        <img src="logo.png" alt="Mega College Logo" class="logo-img" />
+      </button>
+
+      <div class="brand">
+        <h1>MegaMate</h1>
+        <span>Your Campus. Your Assistant. One Platform.</span>
+      </div>
+    </div>
+
+    <nav class="tabs">
+      <button class="tab-btn active" data-tab="chat">AI Assistant</button>
+      <button class="tab-btn" data-tab="notices">Notice Board</button>
+      <button class="tab-btn" data-tab="academics">Academics</button>
+      <button class="tab-btn" data-tab="campus">Campus Info</button>
+    </nav>
+
+    <button
+      type="button"
+      id="theme-toggle"
+      class="theme-btn"
+      aria-label="Toggle light and dark mode"
+      title="Switch Theme"
+    >
+      Light Mode
+    </button>
+  </header>
+
+  <main class="container">
+    <!-- 1. AI Chatbot Tab -->
+    <section id="chat" class="tab-content active">
+      <div class="suggested-bar">
+        <button class="chip">Where is the computer laboratory?</button>
+        <button class="chip">What documents are required for admission?</button>
+        <button class="chip">How can I contact the administration?</button>
+        <button class="chip">When is the next examination?</button>
+        <button class="chip">Tell me about the college library.</button>
+      </div>
+
+      <div id="chat-box" class="chat-box">
+        <div class="msg bot">
+          Hi! I'm MegaMate. Ask me anything about Mega College—classes, labs, exams, library, or admissions.
+        </div>
+      </div>
+
+      <form id="chat-form" class="chat-input-area">
+        <input type="text" id="user-input" placeholder="Ask a question about Mega College..." required />
+        <button type="submit">Send</button>
+      </form>
+    </section>
+
+    <!-- 2. Notice Board Tab -->
+    <section id="notices" class="tab-content">
+      <h2>Notice Board</h2>
+      <div id="notices-list" class="card-grid"></div>
+    </section>
+
+    <!-- 3. Academic Resources Tab -->
+    <section id="academics" class="tab-content">
+      <h2>Academic Resources</h2>
+      <div id="academics-list" class="card-grid"></div>
+    </section>
+
+    <!-- 4. Campus Information Tab -->
+    <section id="campus" class="tab-content">
+      <h2>Campus Facilities</h2>
+      <div id="campus-list" class="card-grid"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
