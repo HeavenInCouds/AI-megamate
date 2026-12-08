@@ -1,4 +1,4 @@
-const API_BASE = "http://127.0.0.1:5000";
+const API_BASE = "https://ai-megamate.onrender.com";
 
 // 1. Tab Switching
 const tabButtons = document.querySelectorAll(".tab-btn");
